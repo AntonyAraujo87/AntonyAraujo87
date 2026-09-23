@@ -8,7 +8,7 @@ Estudante de Análise e Desenvolvimento de Sistemas. Aprendendo a construir soft
 
 Desenvolvido com apoio de ferramentas de IA para escrever o código. Meu papel foi definir o comportamento do produto, testar cada caso e caçar o que quebrava até o sistema ficar de pé.
 
-**[Voxa](https://github.com/AntonyAraujo87/Voxa)** — app de desktop para conversar por voz e compartilhar tela com amigos enquanto joga. O áudio e o vídeo vão direto de um computador para o outro; o servidor só apresenta um PC ao outro e sai do caminho, então não existe custo de infraestrutura para a transmissão. Tauri com Rust, React e WebRTC, sinalização em Node hospedada no Render, distribuído como instalador para Windows.
+**[Voxa](https://github.com/AntonyAraujo87/Voxa)** — software de streaming remoto P2P para Windows, focado em vídeo e controle com baixa latência. O motor nativo em Rust captura, codifica e renderiza a transmissão fora do navegador; vídeo e comandos trafegam por UDP com criptografia ponta a ponta, adaptação de qualidade e relay para redes com CGNAT. O Tauri e o React formam apenas o painel de conexão, enquanto um servidor Node no Render cuida da autenticação e do matchmaking.
 
 ---
 
